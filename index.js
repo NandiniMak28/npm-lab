@@ -19,8 +19,8 @@ app.get("/api/info", (req, res) => {
 app.get("/api/user", (req, res) => {
   res.json({
     id: 1,
-    name: "Shreyash Jaiswal",
-    email: "shreyasjaiswal0909@email.com",
+    name: "Nandini Makadia",
+    email: "nandu2807@email.com",
     subject: "Open Source Technology",
     college: "Marwadi University",
     semester: "CE 6th Sem"
